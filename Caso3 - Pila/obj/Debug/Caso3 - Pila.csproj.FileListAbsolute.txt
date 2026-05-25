@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\bin\Debug\Caso3 - Pila.exe.config
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\bin\Debug\Caso3 - Pila.exe
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\bin\Debug\Caso3 - Pila.pdb
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\obj\Debug\Caso3 - Pila.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\obj\Debug\Caso3 - Pila.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\obj\Debug\Caso3 - Pila.exe
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso3 - Pila\obj\Debug\Caso3 - Pila.pdb

@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\bin\Debug\Caso5 - Cola.exe.config
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\bin\Debug\Caso5 - Cola.exe
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\bin\Debug\Caso5 - Cola.pdb
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\obj\Debug\Caso5 - Cola.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\obj\Debug\Caso5 - Cola.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\obj\Debug\Caso5 - Cola.exe
+C:\Users\USUARIO\OneDrive\Escritorio\ESTA_T2\Caso5 - Cola\obj\Debug\Caso5 - Cola.pdb
